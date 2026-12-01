@@ -28,6 +28,10 @@ The site includes a downloadable CV (PDF) generated from the same resume content
 
 | Project | Category |
 |---------|----------|
+| UI Automation — AutomationTestStore (C# + BDD) | Automation |
+| Playwright — Parallel & Visual Testing | Automation |
+| Cypress E2E — Mini Shop | Automation |
+| Unit Testing Lab — JUnit & NUnit | Automation |
 | Regression Testing — Urban Routes | Manual Testing |
 | Test Design — Carpool Feature | Manual Testing |
 | Cross-Browser Testing — Urban Routes | Manual Testing |
