@@ -68,7 +68,7 @@ const i18n = {
     "resume.skill_manual_title": "Manual & Functional Testing",
     "resume.skill_manual_text": "Test case design, equivalence partitioning, boundary value analysis, exploratory testing, regression, smoke & sanity testing",
     "resume.skill_auto_title": "Test Automation",
-    "resume.skill_auto_text": "Selenium WebDriver, Playwright, Cypress, Reqnroll (BDD), Pytest, xUnit, NUnit, JUnit 5, Mocha + Chai, Page Object Model, visual regression",
+    "resume.skill_auto_text": "Selenium WebDriver, Playwright, Cypress, WebdriverIO, Reqnroll / Cucumber (BDD), Pytest, TestNG, xUnit, NUnit, JUnit 5, Mocha + Chai, Allure, Page Object Model, visual regression",
     "resume.skill_api_title": "API Testing",
     "resume.skill_api_text": "Postman, REST, JSON schema validation, Python + requests",
     "resume.skill_mobile_title": "Mobile Testing",
@@ -147,6 +147,10 @@ const i18n = {
     "portfolio.proj17_cat": "Automation · Cypress + CI",
     "portfolio.proj18_title": "Unit Testing Lab — JUnit & NUnit",
     "portfolio.proj18_cat": "Automation · Unit tests + CI",
+    "portfolio.proj19_title": "Java E2E — SauceDemo Checkout (Cucumber)",
+    "portfolio.proj19_cat": "Automation · Selenium + Cucumber",
+    "portfolio.proj20_title": "WebdriverIO — SauceDemo BDD",
+    "portfolio.proj20_cat": "Automation · WebdriverIO + Cucumber",
 
     // Contact
     "contact.title": "Contact",
@@ -219,7 +223,7 @@ const i18n = {
     "resume.skill_manual_title": "Testing Manual y Funcional",
     "resume.skill_manual_text": "Dise\u00f1o de casos de prueba, particionamiento por equivalencia, an\u00e1lisis de valores l\u00edmite, testing exploratorio, regresi\u00f3n, smoke y sanity testing",
     "resume.skill_auto_title": "Automatizaci\u00f3n de Pruebas",
-    "resume.skill_auto_text": "Selenium WebDriver, Playwright, Cypress, Reqnroll (BDD), Pytest, xUnit, NUnit, JUnit 5, Mocha + Chai, Page Object Model, regresi\u00f3n visual",
+    "resume.skill_auto_text": "Selenium WebDriver, Playwright, Cypress, WebdriverIO, Reqnroll / Cucumber (BDD), Pytest, TestNG, xUnit, NUnit, JUnit 5, Mocha + Chai, Allure, Page Object Model, regresi\u00f3n visual",
     "resume.skill_api_title": "Pruebas de API",
     "resume.skill_api_text": "Postman, REST, validaci\u00f3n de esquemas JSON, Python + requests",
     "resume.skill_mobile_title": "Pruebas M\u00f3viles",
@@ -298,6 +302,10 @@ const i18n = {
     "portfolio.proj17_cat": "Automatización · Cypress + CI",
     "portfolio.proj18_title": "Laboratorio de pruebas unitarias — JUnit y NUnit",
     "portfolio.proj18_cat": "Automatización · Pruebas unitarias + CI",
+    "portfolio.proj19_title": "E2E en Java — Checkout de SauceDemo (Cucumber)",
+    "portfolio.proj19_cat": "Automatización · Selenium + Cucumber",
+    "portfolio.proj20_title": "WebdriverIO — SauceDemo con BDD",
+    "portfolio.proj20_cat": "Automatización · WebdriverIO + Cucumber",
 
     // Contact
     "contact.title": "Contacto",
