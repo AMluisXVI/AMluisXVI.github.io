@@ -140,7 +140,7 @@ const i18n = {
     "portfolio.proj14_title": "US-UK Translator",
     "portfolio.proj14_cat": "Regex / Dictionaries \u2014 Node.js",
     "portfolio.proj15_title": "UI Automation — AutomationTestStore (C# + BDD)",
-    "portfolio.proj15_cat": "Automation · Selenium + Reqnroll",
+    "portfolio.proj15_cat": "EPAM · C# + Selenium + Reqnroll",
     "portfolio.proj16_title": "Playwright — Parallel & Visual Testing",
     "portfolio.proj16_cat": "Automation · Playwright + CI",
     "portfolio.proj17_title": "Cypress E2E — Mini Shop",
@@ -148,9 +148,9 @@ const i18n = {
     "portfolio.proj18_title": "Unit Testing Lab — JUnit & NUnit",
     "portfolio.proj18_cat": "Automation · Unit tests + CI",
     "portfolio.proj19_title": "Java E2E — SauceDemo Checkout (Cucumber)",
-    "portfolio.proj19_cat": "Automation · Selenium + Cucumber",
+    "portfolio.proj19_cat": "EPAM · Java + Selenium + Cucumber",
     "portfolio.proj20_title": "WebdriverIO — SauceDemo BDD",
-    "portfolio.proj20_cat": "Automation · WebdriverIO + Cucumber",
+    "portfolio.proj20_cat": "EPAM · WebdriverIO + Cucumber",
 
     // Contact
     "contact.title": "Contact",
@@ -295,7 +295,7 @@ const i18n = {
     "portfolio.proj14_title": "Traductor US-UK",
     "portfolio.proj14_cat": "Backend",
     "portfolio.proj15_title": "Automatización de UI — AutomationTestStore (C# + BDD)",
-    "portfolio.proj15_cat": "Automatización · Selenium + Reqnroll",
+    "portfolio.proj15_cat": "EPAM · C# + Selenium + Reqnroll",
     "portfolio.proj16_title": "Playwright — Pruebas en paralelo y visuales",
     "portfolio.proj16_cat": "Automatización · Playwright + CI",
     "portfolio.proj17_title": "Cypress E2E — Mini Shop",
@@ -303,9 +303,9 @@ const i18n = {
     "portfolio.proj18_title": "Laboratorio de pruebas unitarias — JUnit y NUnit",
     "portfolio.proj18_cat": "Automatización · Pruebas unitarias + CI",
     "portfolio.proj19_title": "E2E en Java — Checkout de SauceDemo (Cucumber)",
-    "portfolio.proj19_cat": "Automatización · Selenium + Cucumber",
+    "portfolio.proj19_cat": "EPAM · Java + Selenium + Cucumber",
     "portfolio.proj20_title": "WebdriverIO — SauceDemo con BDD",
-    "portfolio.proj20_cat": "Automatización · WebdriverIO + Cucumber",
+    "portfolio.proj20_cat": "EPAM · WebdriverIO + Cucumber",
 
     // Contact
     "contact.title": "Contacto",
